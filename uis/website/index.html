@@ -39,7 +39,18 @@
 
     <main id="contenido">
       <section class="relative overflow-hidden bg-slate-900 text-white" aria-labelledby="hero-title">
-        <div class="mx-auto grid max-w-7xl gap-12 px-5 py-20 sm:px-8 sm:py-28 lg:grid-cols-2 lg:items-center lg:py-32">
+        <div class="pointer-events-none absolute inset-y-0 right-0 hidden w-1/2 opacity-25 lg:block" aria-hidden="true">
+          <svg class="h-full w-full" viewBox="0 0 640 520" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+            <path d="M430 70C355 110 480 165 365 205C250 245 440 285 325 330C240 365 305 420 190 458" stroke="#5eead4" stroke-width="2" stroke-dasharray="5 10" />
+            <circle cx="430" cy="70" r="18" stroke="#5eead4" stroke-width="2" />
+            <circle cx="430" cy="70" r="5" fill="#5eead4" />
+            <circle cx="190" cy="458" r="18" stroke="#5eead4" stroke-width="2" />
+            <circle cx="190" cy="458" r="5" fill="#5eead4" />
+            <rect x="337" y="190" width="30" height="30" rx="5" transform="rotate(12 337 190)" stroke="#99f6e4" stroke-width="2" />
+            <path d="m338 199 14 8 15-3M352 207l-3 15" stroke="#99f6e4" stroke-width="2" />
+          </svg>
+        </div>
+        <div class="mx-auto grid min-h-[78vh] max-w-7xl gap-12 px-5 py-24 sm:px-8 sm:py-32 lg:relative lg:z-10 lg:grid-cols-2 lg:items-center lg:py-40">
           <div>
             <p class="mb-5 text-sm font-bold uppercase tracking-[0.18em] text-teal-300">Tu operación, en movimiento</p>
             <h1 id="hero-title" class="max-w-2xl text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-6xl">Logística sencilla para marcas que quieren llegar más lejos.</h1>
@@ -57,36 +68,98 @@
         </div>
       </section>
 
-      <section id="servicios" class="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24" aria-labelledby="services-title">
-        <div class="max-w-2xl">
-          <p class="text-sm font-bold uppercase tracking-[0.18em] text-teal-700">Un socio para cada etapa</p>
-          <h2 id="services-title" class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Menos complejidad logística. Más espacio para crecer.</h2>
-          <p class="mt-5 text-lg leading-8 text-slate-600">Coordinamos el recorrido de tus pedidos con servicios conectados y equipos en Estados Unidos y España.</p>
+      <section id="servicios" class="bg-white pb-8" aria-labelledby="services-title">
+        <div class="mx-auto max-w-7xl px-5 pb-8 pt-24 sm:px-8 sm:pb-12 sm:pt-32">
+          <div class="max-w-3xl">
+            <p class="text-sm font-bold uppercase tracking-[0.18em] text-teal-700">Un socio para cada etapa</p>
+            <h2 id="services-title" class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Menos complejidad logística. Más espacio para crecer.</h2>
+            <p class="mt-5 text-lg leading-8 text-slate-600">Cada pedido sigue un recorrido. Nos ocupamos de los pasos clave para que tu equipo pueda centrarse en el negocio.</p>
+          </div>
+          <nav class="mt-9 flex flex-wrap gap-3" aria-label="Etapas de los servicios">
+            <a class="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition hover:border-teal-600 hover:text-teal-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700" href="#almacenamiento">01 · Almacenamiento</a>
+            <a class="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition hover:border-teal-600 hover:text-teal-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700" href="#preparacion-envio">02 · Preparación y envío</a>
+            <a class="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition hover:border-teal-600 hover:text-teal-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700" href="#devoluciones">03 · Devoluciones</a>
+          </nav>
         </div>
-        <div class="mt-12 grid gap-5 md:grid-cols-3">
-          <article class="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
-            <span class="text-3xl" aria-hidden="true">⌂</span><h3 class="mt-5 text-xl font-bold">Almacenamiento</h3>
-            <p class="mt-3 leading-7 text-slate-600">Guarda tu inventario en nuestras ubicaciones de Los Ángeles y Zaragoza, preparado para responder a tus pedidos.</p>
-          </article>
-          <article class="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
-            <span class="text-3xl" aria-hidden="true">↗</span><h3 class="mt-5 text-xl font-bold">Preparación y envío</h3>
-            <p class="mt-3 leading-7 text-slate-600">Preparamos, empaquetamos y coordinamos la entrega de pedidos a través de nuestra red de transportistas.</p>
-          </article>
-          <article class="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
-            <span class="text-3xl" aria-hidden="true">↩</span><h3 class="mt-5 text-xl font-bold">Logística inversa</h3>
-            <p class="mt-3 leading-7 text-slate-600">Gestionamos el proceso de devolución para que el camino de vuelta también forme parte de la experiencia.</p>
-          </article>
-        </div>
+
+        <article id="almacenamiento" class="border-t border-slate-200 bg-gradient-to-br from-teal-50 via-slate-50 to-white" aria-labelledby="storage-title">
+          <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 sm:px-8 sm:py-24 md:grid-cols-2 md:gap-20">
+            <div class="order-1 md:order-2">
+              <p class="text-sm font-bold uppercase tracking-[0.18em] text-teal-700">01 · Cerca de tus mercados</p>
+              <h3 id="storage-title" class="mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">Almacenamiento listo para responder.</h3>
+              <p class="mt-5 text-lg leading-8 text-slate-600">Tu inventario se guarda en ubicaciones de Los Ángeles y Zaragoza, preparado para acompañar la demanda de tus clientes.</p>
+              <p class="mt-4 leading-7 text-slate-600">Una base organizada para que los productos estén donde comienza su recorrido.</p>
+              <ul class="mt-6 space-y-3 text-sm font-medium text-slate-700">
+                <li class="flex items-start gap-3"><span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-teal-100 text-xs font-extrabold text-teal-800" aria-hidden="true">✓</span> Almacenamiento para marcas de e-commerce</li>
+                <li class="flex items-start gap-3"><span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-teal-100 text-xs font-extrabold text-teal-800" aria-hidden="true">✓</span> Presencia en Los Ángeles y Zaragoza</li>
+              </ul>
+            </div>
+            <div class="relative isolate order-2 min-h-80 overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-teal-100 via-emerald-50 to-white shadow-xl md:order-1 md:min-h-[27rem]" role="img" aria-label="Ilustración de estanterías con cajas organizadas en un almacén">
+              <div class="absolute inset-x-5 top-5 flex items-center justify-between text-[.6rem] font-extrabold tracking-widest text-slate-600 sm:inset-x-6 sm:top-6"><span>ALMACENAMIENTO</span><span class="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white/80 px-3 py-2 text-[.5rem] tracking-wide"><span class="h-2 w-2 rounded-full bg-teal-600" aria-hidden="true"></span>LISTO PARA PREPARAR</span></div>
+              <div class="absolute -bottom-16 -left-8 h-40 w-[130%] -rotate-6 border-t border-teal-900/10 bg-gradient-to-b from-teal-900/5 to-teal-900/15"></div>
+              <div class="absolute left-[12%] top-28 h-48 w-[40%] scale-90 opacity-50 sm:top-32 sm:h-56"><div class="absolute inset-y-0 left-0 w-2 rounded bg-orange-700"></div><div class="absolute inset-y-0 right-0 w-2 rounded bg-orange-700"></div><div class="absolute inset-x-0 top-[32%] h-2 rounded bg-orange-700"></div><div class="absolute inset-x-0 top-[66%] h-2 rounded bg-orange-700"></div><div class="absolute inset-x-0 bottom-0 h-2 rounded bg-orange-700"></div></div>
+              <div class="absolute right-[10%] top-28 h-48 w-[46%] sm:top-32 sm:h-56"><div class="absolute inset-y-0 left-0 w-2 rounded bg-orange-700 shadow"></div><div class="absolute inset-y-0 right-0 w-2 rounded bg-orange-700 shadow"></div><div class="absolute inset-x-0 top-[32%] h-2 rounded bg-orange-700 shadow"></div><div class="absolute inset-x-0 top-[66%] h-2 rounded bg-orange-700 shadow"></div><div class="absolute inset-x-0 bottom-0 h-2 rounded bg-orange-700 shadow"></div><div class="absolute left-[12%] top-[7%] grid h-[24%] w-[32%] place-items-center rounded-md border border-amber-900/20 bg-gradient-to-br from-amber-200 to-amber-500 text-xs font-extrabold text-amber-950 shadow-lg">TF</div><div class="absolute right-[12%] top-[7%] grid h-[24%] w-[32%] place-items-center rounded-md border border-amber-900/20 bg-gradient-to-br from-amber-100 to-amber-400 text-xs font-extrabold text-amber-950 shadow-lg">01</div><div class="absolute left-[12%] top-[40%] grid h-[24%] w-[32%] place-items-center rounded-md border border-amber-900/20 bg-gradient-to-br from-amber-100 to-amber-400 text-xs font-extrabold text-amber-950 shadow-lg">02</div><div class="absolute right-[12%] top-[40%] grid h-[24%] w-[32%] place-items-center rounded-md border border-amber-900/20 bg-gradient-to-br from-amber-200 to-amber-500 text-xs font-extrabold text-amber-950 shadow-lg">03</div></div>
+              <div class="absolute bottom-5 right-5 flex items-center gap-3 rounded-2xl border border-white/80 bg-white/90 p-3 shadow-lg backdrop-blur sm:bottom-6 sm:right-6 sm:p-4"><span class="grid h-9 w-9 place-items-center rounded-xl bg-teal-100 text-lg font-bold text-teal-800" aria-hidden="true">↗</span><span><strong class="block text-xs text-slate-900">Dos ubicaciones</strong><small class="mt-1 block text-[.65rem] text-slate-600">Estados Unidos · España</small></span></div>
+            </div>
+          </div>
+        </article>
+
+        <article id="preparacion-envio" class="border-t border-slate-200 bg-gradient-to-br from-slate-50 via-teal-50 to-slate-50" aria-labelledby="fulfillment-title">
+          <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 sm:px-8 sm:py-24 md:grid-cols-2 md:gap-20">
+            <div>
+              <p class="text-sm font-bold uppercase tracking-[0.18em] text-teal-700">02 · Del estante a la puerta</p>
+              <h3 id="fulfillment-title" class="mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">Cada pedido, en camino.</h3>
+              <p class="mt-5 text-lg leading-8 text-slate-600">Preparamos y empaquetamos los pedidos y coordinamos su entrega a través de una red de transportistas.</p>
+              <p class="mt-4 leading-7 text-slate-600">Un flujo que conecta la preparación en almacén con el siguiente paso: llegar a quien lo espera.</p>
+              <ul class="mt-6 space-y-3 text-sm font-medium text-slate-700">
+                <li class="flex items-start gap-3"><span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-teal-100 text-xs font-extrabold text-teal-800" aria-hidden="true">✓</span> Preparación y empaquetado de pedidos</li>
+                <li class="flex items-start gap-3"><span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-teal-100 text-xs font-extrabold text-teal-800" aria-hidden="true">✓</span> Coordinación de transportistas</li>
+              </ul>
+            </div>
+            <div class="relative isolate min-h-80 overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-cyan-50 via-teal-100 to-slate-100 shadow-xl md:min-h-[27rem]" role="img" aria-label="Ilustración de un paquete preparado que recorre una ruta hacia su destino">
+              <div class="absolute inset-x-5 top-5 flex items-center justify-between text-[.6rem] font-extrabold tracking-widest text-slate-600 sm:inset-x-6 sm:top-6"><span>PREPARACIÓN Y ENVÍO</span><span class="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white/80 px-3 py-2 text-[.5rem] tracking-wide"><span class="h-2 w-2 animate-pulse rounded-full bg-teal-600 motion-reduce:animate-none" aria-hidden="true"></span>EN MOVIMIENTO</span></div>
+              <svg class="absolute inset-x-5 top-20 h-[calc(100%-9rem)] w-[calc(100%-2.5rem)] sm:inset-x-8 sm:top-24 sm:h-[calc(100%-10rem)] sm:w-[calc(100%-4rem)]" viewBox="0 0 520 300" preserveAspectRatio="none" focusable="false" aria-hidden="true"><path d="M48 222C123 222 104 115 207 124s84 117 164 91 72-77 112-69" fill="none" stroke="rgba(13,148,136,.15)" stroke-linecap="round" stroke-linejoin="round" stroke-width="18"/><path d="M48 222C123 222 104 115 207 124s84 117 164 91 72-77 112-69" fill="none" stroke="#0f766e" stroke-dasharray="7 9" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/><circle cx="48" cy="222" r="8" fill="#0f766e" stroke="white" stroke-width="4"/><circle cx="496" cy="146" r="8" fill="#f97316" stroke="white" stroke-width="4"/></svg>
+              <span class="absolute left-[14%] top-[72%] text-[.55rem] font-extrabold tracking-widest text-slate-600">ALMACÉN</span><span class="absolute right-[8%] top-[47%] text-[.55rem] font-extrabold tracking-widest text-slate-600">DESTINO</span>
+              <div class="absolute left-[46%] top-[49%] grid h-12 w-14 -rotate-6 place-items-center rounded-lg border border-amber-900/25 bg-gradient-to-br from-amber-200 to-amber-500 text-xs font-black text-amber-950 shadow-xl">TF<span class="absolute inset-y-0 left-[45%] w-2 border-x border-amber-900/20 bg-amber-50/80"></span><i class="absolute bottom-1 right-1 h-3 w-2 bg-[repeating-linear-gradient(90deg,#fff_0_1px,#64748b_1px_2px)]"></i></div>
+              <div class="absolute inset-x-5 bottom-5 flex items-center gap-3 rounded-2xl border border-white/80 bg-white/90 p-3 shadow-lg backdrop-blur sm:inset-x-6 sm:bottom-6 sm:p-4"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-teal-100 font-black text-teal-800" aria-hidden="true">✓</span><span><strong class="block text-xs text-slate-900">Pedido preparado</strong><small class="mt-1 block text-[.65rem] text-slate-600">Listo para su siguiente etapa</small></span><span class="ml-auto text-[.6rem] font-extrabold tracking-widest text-slate-500">02 / 03</span></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="devoluciones" class="border-t border-slate-200 bg-gradient-to-br from-white via-slate-50 to-teal-50" aria-labelledby="returns-title">
+          <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 sm:px-8 sm:py-24 md:grid-cols-2 md:gap-20">
+            <div class="order-1 md:order-2">
+              <p class="text-sm font-bold uppercase tracking-[0.18em] text-teal-700">03 · El camino de vuelta</p>
+              <h3 id="returns-title" class="mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">Devoluciones con una gestión cuidada.</h3>
+              <p class="mt-5 text-lg leading-8 text-slate-600">Cuando un producto regresa, gestionamos el proceso de devolución para que también forme parte de la experiencia de compra.</p>
+              <p class="mt-4 leading-7 text-slate-600">El recorrido no termina en la entrega: también acompañamos el regreso del producto.</p>
+              <ul class="mt-6 space-y-3 text-sm font-medium text-slate-700">
+                <li class="flex items-start gap-3"><span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-teal-100 text-xs font-extrabold text-teal-800" aria-hidden="true">✓</span> Gestión de productos que regresan</li>
+                <li class="flex items-start gap-3"><span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-teal-100 text-xs font-extrabold text-teal-800" aria-hidden="true">✓</span> Un proceso que también cuida la experiencia</li>
+              </ul>
+            </div>
+            <div class="relative isolate order-2 min-h-80 overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-teal-50 via-emerald-50 to-orange-50 shadow-xl md:order-1 md:min-h-[27rem]" role="img" aria-label="Ilustración del recorrido de un producto devuelto y recibido de nuevo en el almacén">
+              <div class="absolute inset-x-5 top-5 flex items-center justify-between text-[.6rem] font-extrabold tracking-widest text-slate-600 sm:inset-x-6 sm:top-6"><span>LOGÍSTICA INVERSA</span><span class="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white/80 px-3 py-2 text-[.5rem] tracking-wide"><span class="h-2 w-2 rounded-full bg-teal-600" aria-hidden="true"></span>DE VUELTA AL CICLO</span></div>
+              <svg class="absolute inset-x-5 top-20 h-[calc(100%-7rem)] w-[calc(100%-2.5rem)] sm:inset-x-8 sm:top-24 sm:h-[calc(100%-8rem)] sm:w-[calc(100%-4rem)]" viewBox="0 0 520 300" preserveAspectRatio="none" focusable="false" aria-hidden="true"><path d="M466 78C466 39 432 34 385 34H201c-58 0-100 35-100 90v54c0 48-31 73-79 73H52" fill="none" stroke="#0f766e" stroke-dasharray="6 7" stroke-linecap="round" stroke-width="3"/></svg>
+              <div class="absolute right-5 top-24 flex min-h-24 w-28 flex-col items-center justify-center rounded-2xl border border-white bg-white/95 p-3 text-center shadow-lg sm:right-8 sm:top-28"><span class="mb-2 grid h-9 w-9 place-items-center rounded-xl bg-teal-100 text-teal-800"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 20c.5-3.5 2.7-5.3 6.5-5.3s6 1.8 6.5 5.3"/></svg></span><strong class="text-xs">Cliente</strong><small class="mt-1 text-[.6rem] text-slate-600">Inicia la devolución</small></div>
+              <div class="absolute bottom-5 left-5 flex min-h-24 w-28 flex-col items-center justify-center rounded-2xl border border-white bg-white/95 p-3 text-center shadow-lg sm:bottom-6 sm:left-8"><span class="mb-2 grid h-9 w-9 place-items-center rounded-xl bg-orange-100 text-orange-800"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 10 12 4l9 6v10H3zM8 20v-6h8v6M7 10h.01M12 10h.01M17 10h.01"/></svg></span><strong class="text-xs">Almacén</strong><small class="mt-1 text-[.6rem] text-slate-600">Recibe el producto</small></div>
+              <div class="absolute left-1/2 top-[48%] z-10 grid h-12 w-14 -translate-x-1/2 -translate-y-1/2 rotate-6 place-items-center rounded-lg border border-amber-900/25 bg-gradient-to-br from-amber-200 to-amber-500 text-xs font-black text-amber-950 shadow-xl">TF<span class="absolute inset-y-0 left-[45%] w-2 border-x border-amber-900/20 bg-amber-50/80"></span><i class="absolute bottom-1 right-1 h-3 w-2 bg-[repeating-linear-gradient(90deg,#fff_0_1px,#64748b_1px_2px)]"></i></div>
+              <span class="absolute left-1/2 top-[calc(48%+2rem)] -translate-x-1/2 rounded-full border border-orange-200 bg-orange-50 px-3 py-2 text-[.5rem] font-black tracking-widest text-orange-900 shadow">DEVOLUCIÓN</span>
+              </div>
+            </div>
+          </div>
+        </article>
       </section>
 
-      <section class="bg-teal-50" aria-labelledby="reach-title">
+      <section class="border-t-8 border-teal-700 bg-teal-50" aria-labelledby="reach-title">
         <div class="mx-auto grid max-w-7xl gap-8 px-5 py-16 sm:px-8 sm:py-20 md:grid-cols-2 md:items-center">
           <div><p class="text-sm font-bold uppercase tracking-[0.18em] text-teal-800">Experiencia en dos mercados</p><h2 id="reach-title" class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Cerca de tus operaciones a ambos lados del Atlántico.</h2></div>
           <p class="text-lg leading-8 text-slate-700">Fundada en Los Ángeles en 2009, TrackFlow opera en Estados Unidos y España con almacenes en Los Ángeles y Zaragoza. Un equipo logístico acompaña tus pedidos desde que se reciben hasta su entrega o devolución.</p>
         </div>
       </section>
 
-      <section class="bg-white" aria-labelledby="contact-title">
+      <section class="border-t border-slate-200 bg-white" aria-labelledby="contact-title">
         <div class="mx-auto flex max-w-7xl flex-col gap-6 px-5 py-16 sm:px-8 sm:py-20 md:flex-row md:items-center md:justify-between">
           <div><h2 id="contact-title" class="text-3xl font-extrabold tracking-tight">¿Hablamos de tu logística?</h2><p class="mt-3 text-lg text-slate-600">Cuéntanos sobre tu marca y tus necesidades de operación.</p></div>
           <a class="inline-flex w-fit rounded-full bg-teal-700 px-6 py-3.5 font-bold text-white transition hover:bg-teal-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal-700" href="application.html">Contactar con TrackFlow <span class="ml-2" aria-hidden="true">→</span></a>

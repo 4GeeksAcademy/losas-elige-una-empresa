@@ -16,7 +16,7 @@ Antes de modificar código, scripts, esquemas o configuración en `agents/`, `da
 
 ## Reglas del dominio TrackFlow
 
-- Usa `CONTEXT.md` como fuente de verdad del negocio. Distingue los hechos del briefing de las propuestas y supuestos documentados en el banco de memoria o en una skill.
+- Usa el briefing de empresa disponible en la raíz (actualmente `BRIEFING.md`) como fuente de verdad del negocio. Distingue los hechos del briefing de las propuestas y supuestos documentados en el banco de memoria o en una skill.
 - TrackFlow opera almacenes en Los Ángeles y Zaragoza con SGA distintos: uno es software comercial y otro una hoja de cálculo avanzada. No asumas cuál corresponde a cada almacén; el briefing no lo especifica.
 - No presentes inventario como global, sincronizado o en tiempo real: el briefing indica que no existe esa visibilidad compartida.
 - En análisis de inventario, separa cantidad registrada por el sistema de conteo físico. No inventes causas, tolerancias, conversiones, políticas locales ni procedimientos de ajuste; solicita datos faltantes o deriva al personal responsable.
@@ -24,7 +24,7 @@ Antes de modificar código, scripts, esquemas o configuración en `agents/`, `da
 
 ## Ubicación de aplicaciones
 
-- El sitio web público de TrackFlow va en `uis/website`; su ruta de inicio es `/` dentro de esa aplicación y su marca y contenido deben basarse en `CONTEXT.md`.
+- El sitio web público de TrackFlow va en `uis/website`; su ruta de inicio es `/` dentro de esa aplicación y su marca y contenido deben basarse en el briefing de empresa disponible en la raíz.
 - La aplicación interna va en `uis/backoffice`, separada del sitio público. Sus capacidades internas se organizan dentro de ese proyecto; `/` es su ruta de inicio, no una carpeta del monorepo.
 - Las APIs y workers backend van en `services/`. Sigue el README de cada carpeta y documenta cada aplicación o servicio en su propia subcarpeta.
 - No crees un segundo árbol de frontend/API en la raíz ni aplicaciones paralelas en rutas inventadas. Si el trabajo solo pide documentar la arquitectura, no crees las aplicaciones: deja constancia de dónde vivirían cuando se implementen.
@@ -47,7 +47,7 @@ No modifiques las siguientes rutas sin confirmación explícita del desarrollado
 
 - `.git/`: metadatos internos del repositorio.
 - `.devcontainer/`: configuración del entorno de desarrollo.
-- `CONTEXT.md` y `company-choice.md`: contexto y elección de empresa.
+- El briefing de empresa disponible en la raíz y `company-choice.md`: contexto y elección de empresa.
 - `data/raw/` y `data/eval/`: datos fuente y conjuntos de evaluación.
 - Archivos que contengan credenciales, claves privadas, certificados o secretos, incluidos archivos de entorno locales.
 

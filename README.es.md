@@ -23,7 +23,7 @@ Este repositorio es la **plantilla de inicio** para los proyectos transversales.
 
 1. **Usa este repositorio como plantilla** y crea tu propio repo de proyecto.
 2. **Clona** tu repositorio (o ábrelo en Codespaces).
-3. Al crear tu propio repo desde esta plantilla, **reemplaza** su `CONTEXT.md` placeholder con el briefing de la empresa asignada. En este repo, `CONTEXT.md` ya contiene TrackFlow.
+3. Al crear tu propio repo desde esta plantilla, **reemplaza** su placeholder de briefing con el briefing de la empresa asignada. En este repo, el briefing actual de TrackFlow está en `BRIEFING.md`.
 4. **Lee esta guía de carpetas** y abre el `README.md` de la carpeta en la que estés trabajando.
 5. **Empieza a implementar** en la carpeta correcta — no tires todo en la raíz.
 6. **Documenta** lo que añadas: cada app, servicio, agente o pipeline nuevo lleva subcarpeta + README.
@@ -34,16 +34,16 @@ Este repositorio es la **plantilla de inicio** para los proyectos transversales.
 
 Estás construyendo **una sola empresa** a lo largo de muchos hitos y proyectos. Cada carpeta de primer nivel tiene **una responsabilidad clara** — como en un repositorio real de un equipo de ingeniería.
 
-| Capa                    | Carpetas                          | Qué vive aquí                                                               |
-| ----------------------- | --------------------------------- | --------------------------------------------------------------------------- |
-| **Contexto de empresa** | `CONTEXT.md`                      | Datos del dominio, nombres de campos y restricciones de tu empresa asignada |
-| **Cara al usuario**     | `uis/`, `services/`               | Frontends y backends con los que interactúan usuarios u operadores          |
-| **Datos**               | `data/`                           | Archivos crudos, pipelines, datasets procesados y conjuntos de evaluación   |
-| **IA**                  | `agents/`, `skills/`, `mcps/`     | Agentes, capacidades reutilizables para agentes y servidores MCP            |
-| **Automatización**      | `workflows/`                      | Flujos n8n y orquestación entre sistemas                                    |
-| **Reutilización**       | `packages/`, `shared/`            | Tipos compartidos, SDKs, esquemas, plantillas                               |
-| **Operaciones**         | `infra/`, `scripts/`, `internal/` | Docker, despliegue, scripts puntuales, CLIs internas                        |
-| **Documentación**       | `docs/`                           | Arquitectura, decisiones y convenciones de todo el repo                     |
+| Capa                    | Carpetas                          | Qué vive aquí                                                             |
+| ----------------------- | --------------------------------- | ------------------------------------------------------------------------- |
+| **Contexto de empresa** | `BRIEFING.md`                     | Datos y restricciones del dominio TrackFlow                               |
+| **Cara al usuario**     | `uis/`, `services/`               | Frontends y backends con los que interactúan usuarios u operadores        |
+| **Datos**               | `data/`                           | Archivos crudos, pipelines, datasets procesados y conjuntos de evaluación |
+| **IA**                  | `agents/`, `skills/`, `mcps/`     | Agentes, capacidades reutilizables para agentes y servidores MCP          |
+| **Automatización**      | `workflows/`                      | Flujos n8n y orquestación entre sistemas                                  |
+| **Reutilización**       | `packages/`, `shared/`            | Tipos compartidos, SDKs, esquemas, plantillas                             |
+| **Operaciones**         | `infra/`, `scripts/`, `internal/` | Docker, despliegue, scripts puntuales, CLIs internas                      |
+| **Documentación**       | `docs/`                           | Arquitectura, decisiones y convenciones de todo el repo                   |
 
 **Regla rápida:** si tiene interfaz visual → `uis/`. Si expone una API o corre en segundo plano → `services/`. Si mueve o transforma datos → `data/`. Si el trabajo lo hace un modelo de IA → `agents/` (+ `skills/` o `mcps/` según haga falta).
 
@@ -53,7 +53,7 @@ Estás construyendo **una sola empresa** a lo largo de muchos hitos y proyectos.
 
 > 💡 Este repositorio conserva la **estructura base de carpetas y documentación** de la plantilla y ya está inicializado para TrackFlow. Todavía no incluye aplicaciones ejecutables ni scripts globales en la raíz.
 >
-> - `CONTEXT.md` ya contiene el briefing de TrackFlow y es la fuente de verdad del dominio.
+> - `BRIEFING.md` contiene el briefing de TrackFlow y es la fuente de verdad del dominio.
 > - `AGENTS.md` existe en la raíz e indica las reglas del repo, el banco de memoria, las restricciones de TrackFlow y dónde vivirán las futuras aplicaciones.
 > - Existe metadata del paquete compartido en `packages/shared/package.json` (`@repo/shared-types`), pero aún no hay runner de workspace en raíz.
 
@@ -65,11 +65,11 @@ Lee el `README.md` enlazado dentro de cada carpeta antes de empezar a programar 
 
 ### Archivos en la raíz
 
-| Ruta                         | Propósito                                                            | Qué haces aquí                                                                                               |
-| ---------------------------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| [`CONTEXT.md`](./CONTEXT.md) | Fuente única de verdad de tu empresa (Brasaland, TrackFlow o Nexova) | Al crear un proyecto desde esta plantilla, reemplaza el placeholder por el briefing asignado para que apps, agentes y prompts compartan el dominio |
-| `docker-compose.yml`         | Orquestación local de todo el stack                                  | Mantener en la raíz del repo — conecta `services/`, bases de datos y otros contenedores desde un solo lugar  |
-| `README.md` / `README.es.md` | Esta guía                                                            | Orientación — estás aquí                                                                                     |
+| Ruta                           | Propósito                           | Qué haces aquí                                                                                              |
+| ------------------------------ | ----------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| [`BRIEFING.md`](./BRIEFING.md) | Briefing actual de TrackFlow        | En proyectos creados desde la plantilla, reemplaza el placeholder de empresa por el briefing asignado       |
+| `docker-compose.yml`           | Orquestación local de todo el stack | Mantener en la raíz del repo — conecta `services/`, bases de datos y otros contenedores desde un solo lugar |
+| `README.md` / `README.es.md`   | Esta guía                           | Orientación — estás aquí                                                                                    |
 
 ### `uis/` — interfaces de usuario
 
@@ -269,7 +269,7 @@ Guía rápida de decisión:
 ```text
 ai-engineering-company-project-monorepo/
 ├── README.md / README.es.md   # Esta guía
-├── CONTEXT.md                 # ← Reemplazar con el briefing de tu empresa
+├── BRIEFING.md                # ← Briefing actual de TrackFlow
 ├── docker-compose.yml         # ← Orquestación local (raíz del repo)
 ├── uis/                       # Frontends (website, backoffice, dashboards)
 ├── services/                  # API FastAPI centralizada de la empresa

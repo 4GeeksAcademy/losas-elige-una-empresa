@@ -17,7 +17,7 @@ El repositorio es una plantilla y todavía no contiene una aplicación ejecutabl
 - `services/` agrupa servicios backend. La guía recomienda empezar con una API centralizada FastAPI y extraer workers solo cuando sea necesario; es una recomendación, no una decisión tecnológica confirmada.
 - No crear un segundo árbol de frontend/API en la raíz ni duplicar estas aplicaciones en otras rutas. Antes de implementar, seguir el README de la carpeta correspondiente y documentar cada app o servicio en su subcarpeta.
 - Este hito solo documenta la ubicación prevista; no pide crear las aplicaciones ni carpetas de producto.
-- La empresa asignada es TrackFlow; el contexto de negocio está en `CONTEXT.md`.
+- La empresa asignada es TrackFlow; el briefing de negocio actual está en `BRIEFING.md`.
 - No se han documentado todavía decisiones de arquitectura de la solución ni integraciones concretas.
 
 ## Restricciones y consideraciones técnicas
