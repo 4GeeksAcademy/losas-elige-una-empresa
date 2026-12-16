@@ -26,4 +26,4 @@ Para cambios relacionados con almacén o inventario:
 - Distingue el saldo registrado y su fecha de actualización del conteo físico y su fecha. Prueba los estados de ambos almacenes cuando la implementación afecte a ambos; si faltan sistemas o datos para hacerlo, documenta esa limitación.
 - Mantén las operaciones de lectura separadas de cualquier ajuste de stock. No añadas escrituras, umbrales, conversiones o procedimientos locales sin requisitos y autorización documentados.
 
-En cualquier otro dominio de TrackFlow, basa los requisitos en `CONTEXT.md` y clasifica explícitamente los supuestos que el briefing no resuelva.
+En cualquier otro dominio de TrackFlow, basa los requisitos en el briefing de empresa disponible en la raíz (actualmente `BRIEFING.md`) y clasifica explícitamente los supuestos que el briefing no resuelva.

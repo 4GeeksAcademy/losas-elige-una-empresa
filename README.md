@@ -23,7 +23,7 @@ This repository is the **starter template** for transversal projects. You will w
 
 1. **Use this repository as a template** and create your own project repo.
 2. **Clone** your repository (or open it in Codespaces).
-3. When creating your own repo from this template, **replace** its `CONTEXT.md` placeholder with the assigned company briefing. In this repository, `CONTEXT.md` already contains TrackFlow.
+3. When creating your own repo from this template, **replace** its company-briefing placeholder with the assigned company briefing. In this repository, the current TrackFlow briefing is `BRIEFING.md`.
 4. **Read this folder guide** and open the `README.md` of the folder you are working in.
 5. **Start implementing** in the right folder — do not dump everything in the root.
 6. **Document** what you add: each new app, service, agent, or pipeline gets a subfolder + README.
@@ -34,16 +34,16 @@ This repository is the **starter template** for transversal projects. You will w
 
 You are building **one company** across many milestones and projects. Each top-level folder has a **single responsibility** — like a real engineering team repo.
 
-| Layer               | Folders                           | What lives here                                                  |
-| ------------------- | --------------------------------- | ---------------------------------------------------------------- |
-| **Company context** | `CONTEXT.md`                      | Domain facts, field names, constraints for your assigned company |
-| **User-facing**     | `uis/`, `services/`               | Frontends and backends users (or operators) interact with        |
-| **Data**            | `data/`                           | Raw files, pipelines, processed datasets, evaluation sets        |
-| **AI**              | `agents/`, `skills/`, `mcps/`     | Agents, reusable agent capabilities, MCP tool servers            |
-| **Automation**      | `workflows/`                      | n8n flows and cross-system orchestration                         |
-| **Reuse**           | `packages/`, `shared/`            | Shared types, SDKs, schemas, templates                           |
-| **Operations**      | `infra/`, `scripts/`, `internal/` | Docker, deploy configs, one-off scripts, internal CLIs           |
-| **Documentation**   | `docs/`                           | Architecture, decisions, conventions for the whole repo          |
+| Layer               | Folders                           | What lives here                                           |
+| ------------------- | --------------------------------- | --------------------------------------------------------- |
+| **Company context** | `BRIEFING.md`                     | TrackFlow domain facts and constraints                    |
+| **User-facing**     | `uis/`, `services/`               | Frontends and backends users (or operators) interact with |
+| **Data**            | `data/`                           | Raw files, pipelines, processed datasets, evaluation sets |
+| **AI**              | `agents/`, `skills/`, `mcps/`     | Agents, reusable agent capabilities, MCP tool servers     |
+| **Automation**      | `workflows/`                      | n8n flows and cross-system orchestration                  |
+| **Reuse**           | `packages/`, `shared/`            | Shared types, SDKs, schemas, templates                    |
+| **Operations**      | `infra/`, `scripts/`, `internal/` | Docker, deploy configs, one-off scripts, internal CLIs    |
+| **Documentation**   | `docs/`                           | Architecture, decisions, conventions for the whole repo   |
 
 **Rule of thumb:** if it has a UI → `uis/`. If it exposes an API or runs in the background → `services/`. If it moves or transforms data → `data/`. If an AI model does the work → `agents/` (+ `skills/` or `mcps/` as needed).
 
@@ -53,7 +53,7 @@ You are building **one company** across many milestones and projects. Each top-l
 
 > 💡 This repository retains the template's **base folder structure and documentation skeleton** and is initialized for TrackFlow. It does not include runnable apps or global scripts yet.
 >
-> - `CONTEXT.md` contains the TrackFlow briefing and is the source of truth for the business domain.
+> - `BRIEFING.md` contains the TrackFlow briefing and is the source of truth for the business domain.
 > - A root `AGENTS.md` documents repository rules, the memory bank, TrackFlow constraints, and where future applications belong.
 > - Shared package metadata exists in `packages/shared/package.json` (`@repo/shared-types`), but no workspace runner is configured at root.
 
@@ -65,11 +65,11 @@ Read the linked `README.md` inside each folder before you start coding there.
 
 ### Root files
 
-| Path                         | Purpose                                                                   | What you do here                                                                                              |
-| ---------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| [`CONTEXT.md`](./CONTEXT.md) | Single source of truth for your company (Brasaland, TrackFlow, or Nexova) | When creating a project from this template, replace the placeholder with the assigned briefing so apps, agents, and prompts share the same domain |
-| `docker-compose.yml`         | Local dev orchestration for the whole stack                               | Keep at repo root — wires `services/`, databases, and other containers from one place                         |
-| `README.md` / `README.es.md` | This guide                                                                | Orientation — you are here                                                                                    |
+| Path                           | Purpose                                     | What you do here                                                                                           |
+| ------------------------------ | ------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| [`BRIEFING.md`](./BRIEFING.md) | Current TrackFlow business briefing         | In projects created from the template, replace the company-briefing placeholder with the assigned briefing |
+| `docker-compose.yml`           | Local dev orchestration for the whole stack | Keep at repo root — wires `services/`, databases, and other containers from one place                      |
+| `README.md` / `README.es.md`   | This guide                                  | Orientation — you are here                                                                                 |
 
 ### `uis/` — user interfaces
 
@@ -269,7 +269,7 @@ Is it a CLI tool with its own package?     → internal/
 ```text
 ai-engineering-company-project-monorepo/
 ├── README.md / README.es.md   # This guide
-├── CONTEXT.md                 # ← Replace with your company briefing
+├── BRIEFING.md                # ← Current TrackFlow company briefing
 ├── docker-compose.yml         # ← Local dev orchestration (repo root)
 ├── uis/                       # Frontends (website, backoffice, dashboards)
 ├── services/                  # Centralized FastAPI company API
