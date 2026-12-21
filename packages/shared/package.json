@@ -7,7 +7,8 @@
   "types": "index.ts",
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "demo": "tsx demo.ts"
+    "demo": "tsx demo.ts",
+    "build:browser": "esbuild browser-demo.ts --bundle --format=iife --outfile=../../uis/website/inventario-bundle.js"
   },
   "keywords": [
     "types",
@@ -16,6 +17,7 @@
   "author": "",
   "license": "MIT",
   "devDependencies": {
+    "esbuild": "^0.28.2",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2"
   }

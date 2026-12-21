@@ -4,50 +4,27 @@ const records = [
   { sku: "SKU-002", warehouse: "Zaragoza", systemQuantity: 20, physicalCount: null, unit: "unidades" },
 ];
 
+const demoApi = window.TrackFlowDemo;
+
 function filterByWarehouse(items, warehouse) {
   if (warehouse === "Todos") return [...items];
-  return items.filter((item) => item.warehouse === warehouse);
+  return demoApi.filtrarPorAlmacen(items, warehouse);
 }
 
 function linearSearch(items, sku) {
-  for (const item of items) {
-    if (item.sku === sku) return item;
-  }
-  return null;
+  return demoApi.buscarPorSku(items, sku);
 }
 
 function binarySearch(items, sku) {
-  let left = 0;
-  let right = items.length - 1;
-
-  while (left <= right) {
-    const middle = Math.floor((left + right) / 2);
-    const comparison = items[middle].sku.localeCompare(sku);
-
-    if (comparison === 0) return middle;
-    if (comparison < 0) left = middle + 1;
-    else right = middle - 1;
-  }
-
-  return -1;
+  return demoApi.buscarSkuBinario(items, sku);
 }
 
 function sortBySku(items, direction) {
-  return [...items].sort((first, second) => {
-    const comparison = first.sku.localeCompare(second.sku);
-    return direction === "ascendente" ? comparison : -comparison;
-  });
+  return demoApi.ordenarPorSku(items, direction);
 }
 
 function groupByWarehouse(items) {
-  const groups = new Map();
-
-  for (const item of items) {
-    const existing = groups.get(item.warehouse) ?? [];
-    groups.set(item.warehouse, [...existing, item]);
-  }
-
-  return groups;
+  return demoApi.agruparPorAlmacen(items);
 }
 
 function renderItem(item) {
@@ -82,8 +59,10 @@ function execute() {
   const knownCounts = filtered
     .map((item) => item.physicalCount)
     .filter((count) => count !== null);
-  const sum = knownCounts.reduce((total, count) => total + count, 0);
-  const average = knownCounts.length > 0 ? sum / knownCounts.length : null;
+  const sum = demoApi.sumar(knownCounts);
+  const average = demoApi.calcularPromedio(knownCounts);
+  const maximum = demoApi.encontrarMaximo(knownCounts);
+  const minimum = demoApi.encontrarMinimo(knownCounts);
 
   const groupRows = [...groups.entries()].map(([name, items]) =>
     `<li><strong>${name}:</strong> ${items.length} registro(s)</li>`
@@ -95,6 +74,8 @@ function execute() {
       <strong>Conteos conocidos</strong><span>${knownCounts.length}</span>
       <strong>Suma física</strong><span>${sum}</span>
       <strong>Promedio físico</strong><span>${average ?? "Desconocido"}</span>
+      <strong>Máximo físico</strong><span>${maximum ?? "Desconocido"}</span>
+      <strong>Mínimo físico</strong><span>${minimum ?? "Desconocido"}</span>
     </div>
   `;
 }

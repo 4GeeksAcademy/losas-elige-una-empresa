@@ -6,7 +6,18 @@ export interface ValidationResult {
 }
 
 export function esFechaIso(fecha: string): boolean {
-  return !Number.isNaN(Date.parse(fecha));
+  const formatoCompleto = /^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}(?:\.\d{1,3})?(?:Z|[+-]\d{2}:?\d{2})?)?$/;
+
+  if (!formatoCompleto.test(fecha) || Number.isNaN(Date.parse(fecha))) {
+    return false;
+  }
+
+  const [year, month, day] = fecha.slice(0, 10).split("-").map(Number);
+  const fechaCalendario = new Date(Date.UTC(year, month - 1, day));
+
+  return fechaCalendario.getUTCFullYear() === year &&
+    fechaCalendario.getUTCMonth() === month - 1 &&
+    fechaCalendario.getUTCDate() === day;
 }
 
 export function validarInventario(registro: InventoryRecord): ValidationResult {

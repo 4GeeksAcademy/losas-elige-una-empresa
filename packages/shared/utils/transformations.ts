@@ -1,7 +1,11 @@
+function filtrarValoresFinitos(valores: number[]): number[] {
+  return valores.filter((valor) => Number.isFinite(valor));
+}
+
 export function sumar(valores: number[]): number {
   let total = 0;
 
-  for (const valor of valores) {
+  for (const valor of filtrarValoresFinitos(valores)) {
     total += valor;
   }
 
@@ -13,27 +17,33 @@ export function contar(valores: unknown[]): number {
 }
 
 export function calcularPromedio(valores: number[]): number | null {
-  if (valores.length === 0) {
+  const valoresFinitos = filtrarValoresFinitos(valores);
+
+  if (valoresFinitos.length === 0) {
     return null;
   }
 
-  return sumar(valores) / valores.length;
+  return sumar(valoresFinitos) / valoresFinitos.length;
 }
 
 export function encontrarMaximo(valores: number[]): number | null {
-  if (valores.length === 0) {
+  const valoresFinitos = filtrarValoresFinitos(valores);
+
+  if (valoresFinitos.length === 0) {
     return null;
   }
 
-  return Math.max(...valores);
+  return Math.max(...valoresFinitos);
 }
 
 export function encontrarMinimo(valores: number[]): number | null {
-  if (valores.length === 0) {
+  const valoresFinitos = filtrarValoresFinitos(valores);
+
+  if (valoresFinitos.length === 0) {
     return null;
   }
 
-  return Math.min(...valores);
+  return Math.min(...valoresFinitos);
 }
 
 export function contarPorCategoria<T>(

@@ -5,5 +5,5 @@
     "moduleResolution": "bundler",
     "strict": true
   },
-  "include": ["index.ts", "demo.ts", "types/**/*.ts", "utils/**/*.ts"]
+  "include": ["index.ts", "demo.ts", "browser-demo.ts", "types/**/*.ts", "utils/**/*.ts"]
 }
