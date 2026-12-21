@@ -13,7 +13,8 @@ comprueba el codigo TypeScript sin generar archivos JavaScript.
 ## Utilidades disponibles
 
 - `types/models.ts`: interfaces propuestas para TrackFlow.
-- `utils/collections.ts`: filtros, ordenación, agrupación y búsquedas lineal/binaria.
+- `utils/collections.ts`: filtros, ordenación y agrupación.
+- `utils/search.ts`: búsquedas lineal y binaria.
 - `utils/transformations.ts`: suma, conteo, promedio, máximo, mínimo y conteo por categoría.
 - `utils/validations.ts`: validación básica de registros de inventario.
 
@@ -21,7 +22,7 @@ comprueba el codigo TypeScript sin generar archivos JavaScript.
 
 - Interfaces y tipos: `types/models.ts` y `types/index.ts`.
 - Filtrado, ordenación y agrupación: `utils/collections.ts`.
-- Búsqueda lineal y binaria: `utils/collections.ts`.
+- Búsqueda lineal y binaria: `utils/search.ts`.
 - Suma, conteo, promedio, máximo y mínimo: `utils/transformations.ts`.
 - Validación de datos: `utils/validations.ts`.
 - Casos extremos y ejecución terminal: `demo.ts`.
@@ -48,7 +49,7 @@ npm run typecheck
 | --------------------------------------- | ----------------------------------- | ---------------------------------- |
 | Interfaces y tipos                      | `types/models.ts`                   | `npm run typecheck`                |
 | Filtro, ordenación y agrupación         | `utils/collections.ts`              | `npm run demo`                     |
-| Búsqueda lineal y binaria               | `utils/collections.ts`              | Casos encontrados y no encontrados |
+| Búsqueda lineal y binaria               | `utils/search.ts`                   | Casos encontrados y no encontrados |
 | Suma, conteo, promedio, máximo y mínimo | `utils/transformations.ts`          | `npm run demo`                     |
 | Validaciones                            | `utils/validations.ts`              | Datos válidos e inválidos          |
 | Página opcional                         | `inventario.html` y `inventario.js` | Abrir puerto 3000                  |

@@ -22,6 +22,7 @@
 
 - Se configuró TypeScript dentro de `packages/shared/` con comprobación estricta y un demo ejecutable.
 - Se añadieron modelos propuestos, filtros, ordenación, agrupación, búsquedas lineal/binaria, agregaciones y validaciones para datos ficticios.
+- Las búsquedas lineal y binaria están separadas en `packages/shared/utils/search.ts`, conforme a la estructura de la rúbrica.
 - Se añadió una página web de demostración en `uis/website/inventario.html` y se documentó su ejecución en el puerto 3000.
 - La configuración protegida de `.devcontainer/` fue corregida para usar el usuario predeterminado de la imagen y omitir `uv sync` sin proyecto Python.
 - Las comprobaciones específicas de TypeScript, JavaScript y carga HTTP han pasado hasta este checkpoint.

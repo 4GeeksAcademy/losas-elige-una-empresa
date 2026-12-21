@@ -21,6 +21,8 @@
     }
     return grupos;
   }
+
+  // utils/search.ts
   function buscarPorSku(registros, sku) {
     for (const registro of registros) {
       if (registro.sku === sku) {

@@ -1,12 +1,11 @@
 import type { InventoryRecord } from "./types/models.js";
 import {
   agruparPorAlmacen,
-  buscarPorSku,
-  buscarSkuBinario,
   filtrarPorAlmacen,
   filtrarPorSku,
   ordenarPorSku,
 } from "./utils/collections.js";
+import { buscarPorSku, buscarSkuBinario } from "./utils/search.js";
 import {
   calcularPromedio,
   contar,
