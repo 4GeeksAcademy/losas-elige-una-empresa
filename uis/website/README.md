@@ -1,6 +1,6 @@
 # TrackFlow public website
 
-Static public website for TrackFlow. `index.html` is the landing page and `application.html` contains a proposed commercial inquiry form for brands interested in TrackFlow's services. The company briefing (`BRIEFING.md`) does not specify exact application fields, so these fields are a documented design proposal based on the described services, not literal briefing requirements.
+Static public website for TrackFlow. `index.html` is the landing page, `application.html` contains a proposed commercial inquiry form for brands interested in TrackFlow's services, and `inventario.html` contains a client-side TypeScript exercise demonstration with fictitious inventory records. The company briefing (`BRIEFING.md`) does not specify exact application fields or inventory rules, so these fields and examples are documented proposals, not literal briefing requirements.
 
 The form requires name, email, company, consent, a message of at least 10 characters, and at least one service-interest checkbox. Phone, operating country, estimated monthly orders, how the visitor heard about TrackFlow, and the subject line are optional. Visitors can select "Otro/s" and describe their needs in the required message field.
 

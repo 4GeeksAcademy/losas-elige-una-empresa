@@ -7,6 +7,8 @@ corepack prepare pnpm@latest --activate || true
 
 python -m pip install --upgrade pip uv
 
-uv sync
+if [[ -f pyproject.toml ]]; then
+	uv sync
+fi
 
 echo "Devcontainer setup complete."

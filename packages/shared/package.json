@@ -5,11 +5,20 @@
   "description": "Shared types for AI Engineering transversal projects",
   "main": "index.ts",
   "types": "index.ts",
-  "scripts": {},
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx demo.ts",
+    "build:browser": "esbuild browser-demo.ts --bundle --format=iife --outfile=../../uis/website/inventario-bundle.js"
+  },
   "keywords": [
     "types",
     "shared"
   ],
   "author": "",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
 }

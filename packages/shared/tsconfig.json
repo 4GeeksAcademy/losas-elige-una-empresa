@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true
+  },
+  "include": ["index.ts", "demo.ts", "browser-demo.ts", "types/**/*.ts", "utils/**/*.ts"]
+}
