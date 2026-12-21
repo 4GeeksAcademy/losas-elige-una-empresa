@@ -13,7 +13,15 @@
 
 ## Próximos pasos previstos
 
-1. Acordar un primer caso de uso y definir qué queda dentro y fuera del alcance.
-2. Identificar las fuentes de procedimientos y datos disponibles, junto con permisos y restricciones de acceso.
-3. Elegir el stack y documentar las decisiones de arquitectura necesarias para ese caso de uso.
-4. Implementar una primera versión acotada y definir cómo se validará la calidad de sus respuestas o resultados.
+1. Revisar la implementación TypeScript con los criterios de evaluación y completar cualquier laguna confirmada por el profesor.
+2. Preparar datos y casos manuales adicionales para explicar filtros, búsquedas, agregaciones y validaciones.
+3. Integrar la demo de inventario con el stack definitivo solo si el alcance del proyecto lo requiere.
+4. Implementar el siguiente caso de uso acordado con fuentes autorizadas y reglas documentadas.
+
+## Checkpoint actual
+
+- Se configuró TypeScript dentro de `packages/shared/` con comprobación estricta y un demo ejecutable.
+- Se añadieron modelos propuestos, filtros, ordenación, agrupación, búsquedas lineal/binaria, agregaciones y validaciones para datos ficticios.
+- Se añadió una página web de demostración en `uis/website/inventario.html` y se documentó su ejecución en el puerto 3000.
+- La configuración protegida de `.devcontainer/` fue corregida para usar el usuario predeterminado de la imagen y omitir `uv sync` sin proyecto Python.
+- Las comprobaciones específicas de TypeScript, JavaScript y carga HTTP han pasado hasta este checkpoint.
